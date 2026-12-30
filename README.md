@@ -2,7 +2,7 @@
 
 A modern developer portfolio showcasing AI, machine learning, automation, full-stack development, internship experience, and selected projects.
 
-**Live site:** [ai-portfolio-three-delta.vercel.app](https://ai-portfolio-three-delta.vercel.app/)
+**Live site:** [Portfolio](https://portfolio-k5sh90.freebuff.site/)
 
 ## Preview
 
